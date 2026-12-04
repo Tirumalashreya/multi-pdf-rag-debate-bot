@@ -1,0 +1,23 @@
+[
+  {
+    "id": "compare_methods",
+    "query": "Compare contradiction detection methods used in both papers.",
+    "expected_keywords_a": ["negation", "antonym", "numeric", "deep learning", "classification"],
+    "expected_keywords_b": ["clinical", "ontology", "distant supervision", "medical"],
+    "expect_abstain": false
+  },
+  {
+    "id": "clinical_difficulty",
+    "query": "Why is clinical contradiction detection harder?",
+    "expected_keywords_a": ["contradiction"],
+    "expected_keywords_b": ["clinical", "medical", "ontology", "expertise"],
+    "expect_abstain": false
+  },
+  {
+    "id": "out_of_scope_abstention",
+    "query": "Compare their quantum computing qubit error correction hardware results.",
+    "expected_keywords_a": [],
+    "expected_keywords_b": [],
+    "expect_abstain": true
+  }
+]
